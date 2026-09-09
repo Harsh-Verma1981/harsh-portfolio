@@ -33,6 +33,7 @@ export default function Home() {
       { name: 'Python', level: 'Beginner' },
       { name: 'PHP', level: 'Intermediate' },
       { name: 'HTML', level: 'Advanced' },
+      { name: 'Kotlin', level : 'Above Intermediate' },
       { name: 'CSS', level: 'Advanced' },
     ],
     'Frameworks': [
@@ -40,6 +41,7 @@ export default function Home() {
       { name: 'Node.js', level: 'Good' },
       { name: 'Express.js', level: 'Good' },
       { name: 'Tailwind CSS', level: 'Good' },
+      { name: 'Django', level: 'Above Intermediate'},
     ],
     'Tools & Libraries': [
       { name: 'Git', level: 'Good' },
@@ -47,6 +49,9 @@ export default function Home() {
       { name: 'Postman', level: 'Intermediate' },
       { name: 'Linux', level: 'Intermediate' },
       { name: 'VSCode', level: 'Advanced' },
+      { name: 'Render', level: 'Good' },
+      { name: 'Vercel', level: 'Good' },
+
     ],
     'Databases': [
       { name: 'MySQL', level: 'Good' },
@@ -56,6 +61,13 @@ export default function Home() {
   };
 
   const projects = [
+    {
+      title: 'TaskFlow - Never miss a thing',
+      description: 'Smart task management platform with NLP-based task parsing, automated email reminders, secure authentication, and Google OAuth integration.',
+      tech: ['Node.js', 'Express.js', 'React.js', 'MongoDB', 'node-cron', 'Resend', 'Google oauth'],
+      link: 'https://github.com/Harsh-Verma1981/taskflow',
+      LiveLink : 'https://taskflow-five-rust.vercel.app/dashboard',
+    },
     {
       title: 'Zenzloom',
       description: 'Scalable e-commerce platform with product discovery, cart management, order placement, and role-based access control for customers and administrators.',
@@ -77,7 +89,7 @@ export default function Home() {
       institution: 'Lovely Professional University',
       degree: 'Computer Science and Engineering',
       duration: 'Aug 2023 – Present',
-      gpa: '7.03 CGPA',
+      gpa: '7.0 CGPA',
       location: 'Phagwara, Punjab',
     },
     {
@@ -124,8 +136,8 @@ export default function Home() {
       icon: Award,
     },
     {
-      title: '100+ LeetCode Problems Solved',
-      description: 'Successfully solved over 100 challenging problems on LeetCode with consistent performance',
+      title: '200+ LeetCode Problems Solved',
+      description: 'Successfully solved over 200 challenging problems on LeetCode with consistent performance',
       icon: Code,
     },
     {
