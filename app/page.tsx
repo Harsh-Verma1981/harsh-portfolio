@@ -47,8 +47,8 @@ export default function Home() {
       { name: 'Git', level: 'Good' },
       { name: 'GitHub', level: 'Good' },
       { name: 'Postman', level: 'Intermediate' },
-      { name: 'Linux', level: 'Intermediate' },
-      { name: 'VSCode', level: 'Advanced' },
+      { name: 'Linux', level: 'Above Intermediate' },
+      // { name: 'VSCode', level: 'Advanced' },
       { name: 'Render', level: 'Good' },
       { name: 'Vercel', level: 'Good' },
 
@@ -66,7 +66,7 @@ export default function Home() {
       description: 'Smart task management platform with NLP-based task parsing, automated email reminders, secure authentication, and Google OAuth integration.',
       tech: ['Node.js', 'Express.js', 'React.js', 'MongoDB', 'node-cron', 'Resend', 'Google oauth'],
       link: 'https://github.com/Harsh-Verma1981/taskflow',
-      LiveLink : 'https://taskflow-five-rust.vercel.app/dashboard',
+      LiveLink : 'https://taskflow-five-rust.vercel.app/',
     },
     {
       title: 'Zenzloom',
@@ -89,26 +89,32 @@ export default function Home() {
       institution: 'Lovely Professional University',
       degree: 'Computer Science and Engineering',
       duration: 'Aug 2023 – Present',
-      gpa: '7.0 CGPA',
       location: 'Phagwara, Punjab',
+      gpa: '6.9 CGPA',
     },
     {
       institution: 'Aggarwal Public School',
       degree: 'Intermediate (XII)',
       duration: 'Apr 2022 – May 2023',
-      percentage: '73%',
       location: 'Faridabad, Haryana',
+      percentage: '66.2%',
     },
     {
       institution: 'Aggarwal Public School',
       degree: 'Matriculation (X)',
       duration: 'Apr 2020 – Jun 2021',
-      percentage: '65%',
       location: 'Faridabad, Haryana',
+      percentage: '57%',
     },
   ];
 
   const certifications = [
+    {
+      title: 'ReactJS',
+      issuer: 'Infosys Springboard',
+      date: 'May 2026',
+      link: 'https://drive.google.com/file/d/1z3NfO7lHqdutmmq7DcSSCmCyp3_F70Kh/view',
+    },
     {
       title: 'Bits and Bytes of Computer Networking',
       issuer: 'Coursera',
